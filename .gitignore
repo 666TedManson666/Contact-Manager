@@ -1,0 +1,22 @@
+# Credenciales — NUNCA subir al repositorio
+.env
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Vite / Build output
+frontend/dist/
+frontend/.vite/
+
+# Docker volumes
+postgres_data/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.swp
+*.swo
