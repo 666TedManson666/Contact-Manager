@@ -116,7 +116,7 @@ Copia `.env.example` a `.env` y completa cada valor:
 | `SMTP_USER` | Usuario SMTP (tu Gmail) | `tu@gmail.com` |
 | `SMTP_PASS` | Contraseña de Aplicación de Google | `abcd efgh ijkl mnop` |
 | `SMTP_FROM` | Nombre y email del remitente | `"Contact Manager <tu@gmail.com>"` |
-| `NOTIFICATION_EMAIL` | Email receptor de notificaciones | `alcidesfriassanchez@gmail.com` |
+| `NOTIFICATION_EMAIL` | Email receptor de notificaciones | `noel.santamaria@rodelag.com` |
 
 ---
 
